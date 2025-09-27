@@ -19,5 +19,36 @@ function getTime(){
     setTimeout(getTime,1000);
 }
 
+function Font1(){
+    document.querySelectorAll(".section").forEach(el =>{
+        el.style.setProperty("font-family","SUSE Mono");
+    })
+}
+function Font2(){
+    document.querySelectorAll(".section").forEach(el=>{
+        el.style.setProperty("font-family","Oswald");
+    })
+}
+function Font3() {
+    document.querySelectorAll(".section").forEach(el => {
+        el.style.setProperty("font-Family", "Playfair Display");
+    })
+}
+    function plusFont(){
+        var x =window.getComputedStyle(document.getElementById("hours")).fontSize;
+        var y =parseFloat(x);
+        document.getElementById("hours").style.fontSize = (y+1)+"px";
+        document.getElementById("minutes").style.fontSize = (y+1)+"px";
+        document.getElementById("seconds").style.fontSize = (y+1)+"px";
+    }
+    function minusFont(){
+        var x =window.getComputedStyle(document.getElementById("hours")).fontSize;
+        var y =parseFloat(x);
+        document.getElementById("hours").style.fontSize = (y-1)+"px";
+        document.getElementById("minutes").style.fontSize = (y-1)+"px";
+        document.getElementById("seconds").style.fontSize = (y-1)+"px";
+    }
+
+
 
 

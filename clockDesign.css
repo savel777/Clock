@@ -1,11 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 *{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-section{
-    height: 100vh;
+body{
     background-color: #00003c;
+    height: 100vh;
+}
+section{
+    height: 80%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -45,7 +51,7 @@ div{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 2x;
+    gap: 2px;
 }
 @keyframes showHidden {
     0%{
@@ -64,6 +70,19 @@ div{
         opacity: 0;
     }
 }
+.firstFont{
+    font-family: "SUSE Mono", sans-serif;
+    font-optical-sizing: auto;
+}
+.secondFont{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+}
+.thirdFont{
+        font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+}
+
 
 
 

@@ -3,11 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <title>Clock</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
     <link rel="stylesheet" href="clockDesign.css">
     <script src="index.js" defer></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </head>
 <body>
-<section>
+<div class="btn-group design section">
+    <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+        Custom Design
+    </button>
+    <ul class="dropdown-menu dropdown-menu-end">
+        <li><button class="dropdown-item firstFont" type="button" onclick="Font1()">SUSE Mono</button></li>
+        <li><button class="dropdown-item secondFont" type="button" onclick="Font2()">Oswald</button></li>
+        <li><button class="dropdown-item thirdFont" type="button" onclick="Font3()">Playfair Display</button></li>
+    </ul>
+</div>
+<div class="buttonSize">
+    <h3>Font Size</h3>
+    <button class="btn btn-primary" onclick="plusFont()">+</button>
+    <button class="btn btn-primary" onclick="minusFont()">-</button>
+</div>
+<section class="section">
     <div class="numbers">
         <div id="hours">
             <p>88</p>
